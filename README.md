@@ -1,4 +1,4 @@
-<img width="627" height="876" alt="Login" src="https://github.com/user-attachments/assets/bc3c8842-c714-45ed-b35b-91f1b9c1f2ec" /># MedEase — Healthcare Appointment & Wellness App
+/># MedEase — Healthcare Appointment & Wellness App
 
 **MedEase** is a Flutter mobile application designed to help patients find doctors, book and manage appointments, and keep track of their daily health metrics in one place.
 
