@@ -1,1 +1,7 @@
 
+git init
+git add .
+git commit -m "Initial commit: MedEase Flutter app"
+git branch -M main
+git remote add origin https://github.com/424005180-sketch/MedEase-App.git
+git push -u origin main
