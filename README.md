@@ -61,5 +61,5 @@ medease/
 
 ## Author
 
-**Lastname, Firstname**
-PC16 – Mobile Development with Lab, Section [Section]
+**Lizardo Gerald BSIT 3.4**
+PC16 – Mobile Development with Lab, 
