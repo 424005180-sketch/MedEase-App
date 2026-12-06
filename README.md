@@ -44,9 +44,12 @@
     <td align="center"><b>Profile</b></td>
   </tr>
   <tr>
-    <td><img width="200" alt="Calendar" src="PASTE_CALENDAR_LINK" /></td>
-    <td><img width="200" alt="Chat" src="PASTE_CHAT_LINK" /></td>
-    <td><img width="200" alt="Profile" src="PASTE_PROFILE_LINK" /></td>
+    <td><img width="200" alt="Calendar" src="<img width="612" height="760" alt="Calendar" src="https://github.com/user-attachments/assets/742be1eb-c954-4baf-8461-f1dc760293f2" />
+" /></td>
+    <td><img width="200" alt="Chat" src="<img width="625" height="761" alt="Chat" src="https://github.com/user-attachments/assets/3728c3fc-8b44-4f54-b31a-a780047a32a4" />
+" /></td>
+    <td><img width="200" alt="Profile" src="<img width="635" height="760" alt="profile" src="https://github.com/user-attachments/assets/05fad4aa-4266-43a8-9ccb-862ae0ae073b" />
+" /></td>
   </tr>
 </table>
 
