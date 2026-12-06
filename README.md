@@ -29,7 +29,8 @@
 |---|---|---|
 | <img width="60" height="100" alt="Login" src="https://github.com/user-attachments/assets/27c984e2-49d9-41e9-b930-58bc74caf508" />
 
-) | ![Home](screenshots/home.png) | ![Explore](screenshots/explore.png) |
+) | <img width="60" height="100" alt="home" src="https://github.com/user-attachments/assets/c0c22b9e-504d-4021-ae7e-12d4ef417292" />
+![Explore](screenshots/explore.png) |
 
 | Calendar | Chat | Profile |
 |---|---|---|
