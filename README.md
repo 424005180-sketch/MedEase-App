@@ -29,8 +29,9 @@
 |---|---|---|
 | <img width="60" height="100" alt="Login" src="https://github.com/user-attachments/assets/27c984e2-49d9-41e9-b930-58bc74caf508" />
 
-) | <img width="60" height="100" alt="home" src="https://github.com/user-attachments/assets/c0c22b9e-504d-4021-ae7e-12d4ef417292" />
-![Explore](screenshots/explore.png) |
+
+![Explore](<img width="622" height="762" alt="home" src="https://github.com/user-attachments/assets/3f012f81-0f44-4e7c-8a5f-9cdc5b076dbf" />
+) |
 
 | Calendar | Chat | Profile |
 |---|---|---|
