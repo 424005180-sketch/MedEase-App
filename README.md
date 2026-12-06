@@ -27,7 +27,8 @@
 
 | Login | Home | Explore |
 |---|---|---|
-| ![Login]
+| ![Login] <img width="50" height="50" alt="Login" src="https://github.com/user-attachments/assets/27c984e2-49d9-41e9-b930-58bc74caf508" />
+
 ) | ![Home](screenshots/home.png) | ![Explore](screenshots/explore.png) |
 
 | Calendar | Chat | Profile |
