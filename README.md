@@ -25,34 +25,7 @@
 
 ## Screenshots
 
-## Screenshots
-
-<table>
-  <tr>
-    <td align="center"><b>Login</b></td>
-    <td align="center"><b>Home</b></td>
-    <td align="center"><b>Explore</b></td>
-  </tr>
-  <tr>
-    <td><img width="200" alt="Login" src="https://github.com/user-attachments/assets/63528ea2-b374-4135-ba70-b538e9ca5edd" /></td>
-    <td><img width="200" alt="Home" src="https://github.com/user-attachments/assets/0ab094ac-f355-4626-b97a-9b2697438dba" /></td>
-    <td><img width="200" alt="Explore" src="https://github.com/user-attachments/assets/4ad3a01c-37a0-41f2-ac62-63921f1160ce" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Calendar</b></td>
-    <td align="center"><b>Chat</b></td>
-    <td align="center"><b>Profile</b></td>
-  </tr>
-  <tr>
-    <td><img width="200" alt="Calendar" src="<img width="612" height="760" alt="Calendar" src="https://github.com/user-attachments/assets/742be1eb-c954-4baf-8461-f1dc760293f2" />
-" /></td>
-    <td><img width="200" alt="Chat" src="<img width="625" height="761" alt="Chat" src="https://github.com/user-attachments/assets/3728c3fc-8b44-4f54-b31a-a780047a32a4" />
-" /></td>
-    <td><img width="200" alt="Profile" src="<img width="635" height="760" alt="profile" src="https://github.com/user-attachments/assets/05fad4aa-4266-43a8-9ccb-862ae0ae073b" />
-" /></td>
-  </tr>
-</table>
-
+<table> <tr> <td align="center"><b>Login</b></td> <td align="center"><b>Home</b></td> <td align="center"><b>Explore</b></td> </tr> <tr> <td><img width="200" alt="Login" src="https://github.com/user-attachments/assets/63528ea2-b374-4135-ba70-b538e9ca5edd" /></td> <td><img width="200" alt="Home" src="https://github.com/user-attachments/assets/0ab094ac-f355-4626-b97a-9b2697438dba" /></td> <td><img width="200" alt="Explore" src="https://github.com/user-attachments/assets/4ad3a01c-37a0-41f2-ac62-63921f1160ce" /></td> </tr> <tr> <td align="center"><b>Calendar</b></td> <td align="center"><b>Chat</b></td> <td align="center"><b>Profile</b></td> </tr> <tr> <td><img width="200" alt="Calendar" src="https://github.com/user-attachments/assets/742be1eb-c954-4baf-8461-f1dc760293f2" /></td> <td><img width="200" alt="Chat" src="https://github.com/user-attachments/assets/3728c3fc-8b44-4f54-b31a-a780047a32a4" /></td> <td><img width="200" alt="Profile" src="https://github.com/user-attachments/assets/05fad4aa-4266-43a8-9ccb-862ae0ae073b" /></td> </tr> </table>
 ## Design
 
 Figma prototype: [MedEase Figma Design](https://www.figma.com/design/your-file-link)
