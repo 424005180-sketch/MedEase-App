@@ -1,4 +1,4 @@
-/># MedEase — Healthcare Appointment & Wellness App
+# MedEase — Healthcare Appointment & Wellness App
 
 **MedEase** is a Flutter mobile application designed to help patients find doctors, book and manage appointments, and keep track of their daily health metrics in one place.
 
@@ -27,9 +27,8 @@
 
 | Login | Home | Explore |
 |---|---|---|
-|![Login]! (<img width="60" height="100" alt="Login" src="https://github.com/user-attachments/assets/27c984e2-49d9-41e9-b930-58bc74caf508"/>) ![Home]! <img width="622" height="762" alt="home" src="https://github.com/user-attachments/assets/e4323692-b20e-4ee9-8ad1-6e458137dbf9" />
-
-
+| ![Login](<img width="60" height="100" alt="Login" src="https://github.com/user-attachments/assets/63528ea2-b374-4135-ba70-b538e9ca5edd" />
+) | ![Home](screenshots/home.png) | ![Explore](screenshots/explore.png) |
 
 | Calendar | Chat | Profile |
 |---|---|---|
@@ -58,7 +57,7 @@ Figma prototype: [MedEase Figma Design](https://www.figma.com/design/your-file-l
    To run in Chrome: `flutter run -d chrome`
 
 ## Project Structure
-      
+
 ```
 medease/
 ├── lib/
@@ -70,5 +69,5 @@ medease/
 
 ## Author
 
-**Lizardo Gerald**
-PC16 – Mobile Development with Lab, 
+**Lastname, Firstname**
+PC16 – Mobile Development with Lab, Section [Section]
